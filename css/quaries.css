@@ -1,0 +1,267 @@
+/* HOME PAGE */
+@media (max-width: 1088px) {
+  .heading-primary {
+    font-size: 4rem;
+  }
+  .hero-description {
+    font-size: 1.5rem;
+  }
+
+  .start-button,
+  .learn-btn {
+    padding: 1.5rem;
+    font-size: 1.5rem;
+  }
+  .hero-imgbox {
+    min-height: 30rem;
+  }
+
+  .stats-section {
+    padding: 2rem;
+  }
+  .counter,
+  .suffix {
+    font-size: 3rem;
+  }
+
+  .experience .grid--4-cols {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 4rem;
+  }
+
+  .free-cons-box h2 {
+    font-size: 2.5rem;
+  }
+  .free-cons-box p {
+    font-size: 1.5rem;
+  }
+
+  .footer .grid--4-cols {
+    grid-template-columns: 1fr 1fr 1fr;
+    row-gap: 4rem;
+  }
+
+  .footer {
+    padding: 5rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .hero-imgbox {
+    min-height: 65rem;
+  }
+
+  .section-hero {
+    text-align: center;
+  }
+
+  .action-btn-box {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 646px) {
+  .hero {
+    grid-row-gap: 4rem;
+  }
+  .hero-imgbox {
+    min-height: 50rem;
+  }
+  .vision p {
+    font-size: 1.5rem;
+  }
+  .vision span {
+    padding: 1.5rem 2rem;
+    font-size: 1rem;
+  }
+  .counter,
+  .suffix {
+    font-size: 2rem;
+  }
+  .stat-box p {
+    font-size: 1.2rem;
+  }
+
+  .footer .grid--4-cols {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 3rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .experience .grid--4-cols {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .footer {
+    padding: 3rem 1rem;
+  }
+  .list-item-small span {
+    text-align: left;
+  }
+}
+
+@media (max-width: 504px) {
+  .stats-section {
+    padding: 2.5rem 1rem;
+  }
+  .stat-box p {
+    font-size: 1.2rem;
+  }
+  .hero-imgbox {
+    min-height: 40rem;
+  }
+  .counter .suffix {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 469px) {
+  .start-button,
+  .learn-btn {
+    padding: 1.2rem;
+    font-size: 1.2rem;
+  }
+  .action-btn-box {
+    gap: 1.5rem;
+  }
+
+  .grid--4-cols div p,
+  li {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 501px) {
+  .stats-section {
+    flex-direction: column;
+    gap: 4.5rem;
+  }
+  .counter,
+  .suffix {
+    font-size: 3rem;
+  }
+  .free-cons-btn {
+    padding: 1.5rem 2rem;
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 390px) {
+  .footer .grid--4-cols {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 1.5rem;
+    padding: 1.5;
+  }
+}
+
+/* ABOUT PAGE */
+@media (max-width: 1000px) {
+  .experience .grid--2-cols {
+    grid-template-columns: 1fr;
+  }
+  .dedicated {
+    padding: 4rem 0;
+  }
+
+  .qualification .grid--2-cols {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 937px) {
+  .experience div h2 {
+    text-align: center;
+  }
+
+  .experience .grid--3-cols {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
+
+@media (max-width: 742px) {
+  .container .experience-box {
+    text-align: center;
+  }
+  .qualification .heading-secondary {
+    font-size: 3rem;
+    margin-bottom: 2.5rem;
+  }
+}
+
+@media (max-width: 737px) {
+  .qualification {
+    padding: 3rem 5rem;
+  }
+
+  .experience .grid--3-cols {
+    gap: 4rem;
+  }
+}
+
+@media (max-width: 624px) {
+  .qualification .qualification-box {
+    padding: 2rem 1rem;
+  }
+}
+
+@media (max-width: 515px) {
+  .qualification {
+    padding: 1.5rem 1rem;
+  }
+
+  .qualification .heading-secondary {
+    font-size: 2.5rem;
+  }
+  .philosophy-text {
+    font-size: 2rem;
+    margin-top: 3rem;
+  }
+
+  .hero-about .vision {
+    padding: 4rem 0 3rem 0;
+  }
+
+  .experience {
+    padding: 1rem;
+  }
+
+  .grid h2 {
+    font-size: 2rem;
+    margin-top: 2rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .services-number {
+    text-align: center;
+  }
+
+  .services-number div {
+    display: flex;
+    justify-content: center;
+  }
+
+  .vision .our-vision {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 884px) {
+  .curriculum {
+    grid-template-columns: 1fr;
+  }
+  .curriculum .feature h3 {
+    line-height: 1.4;
+  }
+}
+
+@media (max-width: 937px) {
+  .our-approach {
+    gap: 2rem;
+  }
+}
